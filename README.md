@@ -1,6 +1,8 @@
-# WhatsApp AI Assistant (2023)
+# WhatsApp Administrative Assistant (2023)
 
-A Node.js prototype that answers WhatsApp messages with OpenAI and reads text in photos using Google Cloud Vision. I originally deployed it on AWS Lambda and API Gateway in October 2023. This portfolio edition is based on the recovered Lambda code, with changes for public release.
+I built this pilot to make it easier to get help with everyday paperwork from a phone. You could send a question or a photo of a document over WhatsApp to get an explanation, a translation, or help drafting a reply.
+
+I used GPT-3.5 for replies and started with Tesseract, an open-source OCR engine, before switching to Google Cloud Vision. The pilot went live on AWS Lambda and API Gateway in October 2023 and ran for a few weeks. It was my starting point for building applications with AI.
 
 ## How it works
 
